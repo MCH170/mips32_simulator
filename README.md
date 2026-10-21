@@ -1,5 +1,5 @@
 # mips32_simulator
-MIPS32 cycle-accurate simulator.
+MIPS32 cycle-accurate CPU simulator.
 
 Singlecycle, Multicycle, and Pipelined version (with Hazard Detection and Forwarding).
 
